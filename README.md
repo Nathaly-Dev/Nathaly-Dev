@@ -20,14 +20,13 @@ Formação: graduação em Análise e Desenvolvimento de Sistemas e duas pós-gr
 
 ## Projetos
 
+Três produtos da **VaultPay**, em repositórios separados e com o mesmo design system.
+
 | Projeto | O que é | Status |
 | :------ | :------ | :----- |
-| **Bússola** | Central pessoal de rotina, foco e progresso, instalável como app no PC e no celular, com dados sincronizados. Next.js, TypeScript e Supabase. | Em desenvolvimento |
-| [**Portfólio**](https://portfolio-nathaly-omega.vercel.app) | Site bilíngue (PT/EN), com modo claro e escuro, projetos e currículo. Next.js e TypeScript. | Publicado |
-| **Menu Go** | Sistema de gestão de restaurante, feito aprendendo Python. | Concluído |
-| **Learning Journal** | Notas técnicas e documentação de estudos. | Contínuo |
-
-Os demais projetos, com problema, solução e stack, ficam no [portfólio](https://portfolio-nathaly-omega.vercel.app).
+| **Assist** | Atendimento ao cliente com IA (RAG): responde citando a fonte, encaminha para um atendente humano quando não sabe e mascara dados pessoais (LGPD). Interface de conversa voltada ao cliente. | Quase finalizado |
+| **Insights** | Agente de IA que responde perguntas em linguagem natural sobre dados financeiros internos, consultando o banco com segurança: somente leitura, bloqueio de SQL perigoso e log de auditoria. Mostra cards de métrica, gráficos, tabela e o SQL gerado. | Em desenvolvimento |
+| **Triage** | Triagem interna de tickets e contestações: classifica categoria e prioridade e compara ML clássico com LLM (custo x acurácia). Um humano aprova ou recusa a sugestão da IA. Painel de back-office. | Em desenvolvimento |
 
 ---
 
