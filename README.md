@@ -14,19 +14,23 @@
 
 Engenheira de IA júnior com foco em **IA generativa de ponta a ponta** (LLMs, RAG e agentes), construída sobre uma base de **backend em Python e SQL**. Trabalho com segurança e de forma governada, e busco minha primeira posição como Engenheira de IA Júnior, em vagas **remotas ou híbridas**.
 
-Formação: graduação em Análise e Desenvolvimento de Sistemas e duas pós-graduações, em **IA e Machine Learning** e em **Desenvolvimento Web Full Stack**.
+## Como eu trabalho
+
+- **IA que não inventa:** responde com base em fontes, mostra de onde veio a resposta e encaminha para um humano quando não sabe.
+- **Segurança e LGPD desde o início:** dados pessoais mascarados, acesso somente leitura e log de auditoria.
+- **Medir antes de afirmar:** avaliação de LLMs e comparação de custo x acurácia antes de escolher uma solução.
 
 ---
 
 ## Projetos
 
-Três produtos da **VaultPay**, em repositórios separados e com o mesmo design system.
+Três produtos de IA para a **VaultPay**, uma fintech fictícia, em repositórios separados e com o mesmo [design system](https://github.com/Nathaly-Dev/vaultpay-design-system).
 
 | Projeto | O que é | Status |
 | :------ | :------ | :----- |
-| **Assist** | Atendimento ao cliente com IA (RAG): responde citando a fonte, encaminha para um atendente humano quando não sabe e mascara dados pessoais (LGPD). Interface de conversa voltada ao cliente. | Quase finalizado |
-| **Insights** | Agente de IA que responde perguntas em linguagem natural sobre dados financeiros internos, consultando o banco com segurança: somente leitura, bloqueio de SQL perigoso e log de auditoria. Mostra cards de métrica, gráficos, tabela e o SQL gerado. | Em desenvolvimento |
-| **Triage** | Triagem interna de tickets e contestações: classifica categoria e prioridade e compara ML clássico com LLM (custo x acurácia). Um humano aprova ou recusa a sugestão da IA. Painel de back-office. | Em desenvolvimento |
+| **[Assist](https://github.com/Nathaly-Dev/vaultpay-assist)**<br><sub>Python · FastAPI · PostgreSQL + pgvector · Ollama · React</sub> | Atendimento ao cliente com IA (RAG): responde citando a fonte, encaminha para um atendente humano quando não sabe e mascara dados pessoais (LGPD). Interface de conversa voltada ao cliente. | Quase finalizado |
+| **Insights**<br><sub>repositório em breve</sub> | Agente de IA que responde perguntas em linguagem natural sobre dados financeiros internos, consultando o banco com segurança: somente leitura, bloqueio de SQL perigoso e log de auditoria. Mostra cards de métrica, gráficos, tabela e o SQL gerado. | Em desenvolvimento |
+| **Triage**<br><sub>repositório em breve</sub> | Triagem interna de tickets e contestações: classifica categoria e prioridade e compara ML clássico com LLM (custo x acurácia). Um humano aprova ou recusa a sugestão da IA. Painel de back-office. | Em desenvolvimento |
 
 ---
 
@@ -35,10 +39,10 @@ Três produtos da **VaultPay**, em repositórios separados e com o mesmo design 
 **Em uso**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,postgres,git,github,js,html,css,nextjs,ts,tailwind,vscode&theme=dark" alt="Python, PostgreSQL, Git, GitHub, JavaScript, HTML, CSS, Next.js, TypeScript, Tailwind, VS Code">
+  <img src="https://skillicons.dev/icons?i=python,postgres,git,github,js,nextjs,ts,tailwind&theme=dark" alt="Python, PostgreSQL, Git, GitHub, JavaScript, Next.js, TypeScript, Tailwind">
 </p>
 
-**Em formação até dez/2026**
+**Em formação até jan/2027**
 
 `FastAPI` · `RAG` · `embeddings` · `pgvector` · `LangChain` · `MCP` · `Agentes` · `Avaliação de LLMs` · `Docker` · `GitHub Actions` · `pandas`
 
@@ -58,13 +62,10 @@ Três produtos da **VaultPay**, em repositórios separados e com o mesmo design 
 
 ---
 
-## Contato
-
-- Portfólio: [portfolio-nathaly-omega.vercel.app](https://portfolio-nathaly-omega.vercel.app)
-- LinkedIn: [linkedin.com/in/nathaly-vitoria-dev](https://www.linkedin.com/in/nathaly-vitoria-dev/)
-- E-mail: [nathalydc2023@gmail.com](mailto:nathalydc2023@gmail.com)
-- Local: Guareí, SP · Brasil, aberta a vagas remotas ou híbridas
-- Idiomas: português (nativo), inglês (técnico), espanhol (técnico)
+<p align="center">
+  Guareí, SP · Brasil &nbsp;·&nbsp; aberta a vagas remotas ou híbridas<br>
+  <sub>Português (nativo) · Inglês (técnico) · Espanhol (técnico)</sub>
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=B3A6D6" alt="">
