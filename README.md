@@ -28,7 +28,7 @@ Três produtos de IA para a **VaultPay**, uma fintech fictícia, em repositório
 
 | Projeto | O que é | Status |
 | :------ | :------ | :----- |
-| **[Assist](https://github.com/Nathaly-Dev/vaultpay-assist)**<br><sub>Python · FastAPI · PostgreSQL + pgvector · Ollama · React</sub> | Atendimento ao cliente com IA (RAG): responde citando a fonte, encaminha para um atendente humano quando não sabe e mascara dados pessoais (LGPD). Interface de conversa voltada ao cliente. | Quase finalizado |
+| **[Assist](https://github.com/Nathaly-Dev/vaultpay-assist)**<br><sub>Python · FastAPI · PostgreSQL + pgvector · Ollama · React</sub> | Atendimento ao cliente com IA (RAG): responde só com respostas aprovadas, cita a fonte, encaminha para um atendente humano quando não sabe e mascara dados pessoais (LGPD). Avaliado com 100 perguntas: **81 certas entregues**; trocar "o modelo escreve" por "o modelo escolhe" baixou as erradas de 18 para 11 e o tempo mediano de 11,7 s para 5,4 s. | Quase finalizado |
 | **Insights**<br><sub>repositório em breve</sub> | Agente de IA que responde perguntas em linguagem natural sobre dados financeiros internos, consultando o banco com segurança: somente leitura, bloqueio de SQL perigoso e log de auditoria. Mostra cards de métrica, gráficos, tabela e o SQL gerado. | Em desenvolvimento |
 | **Triage**<br><sub>repositório em breve</sub> | Triagem interna de tickets e contestações: classifica categoria e prioridade e compara ML clássico com LLM (custo x acurácia). Um humano aprova ou recusa a sugestão da IA. Painel de back-office. | Em desenvolvimento |
 
@@ -39,12 +39,14 @@ Três produtos de IA para a **VaultPay**, uma fintech fictícia, em repositório
 **Em uso**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,postgres,git,github,js,nextjs,ts,tailwind&theme=dark" alt="Python, PostgreSQL, Git, GitHub, JavaScript, Next.js, TypeScript, Tailwind">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker,git,github,githubactions,react,ts,js,nextjs,tailwind&theme=dark" alt="Python, FastAPI, PostgreSQL, Docker, Git, GitHub, GitHub Actions, React, TypeScript, JavaScript, Next.js, Tailwind">
 </p>
 
-**Em formação até jan/2027**
+`RAG` · `embeddings` · `busca híbrida` · `pgvector` · `avaliação de LLMs` · `prompt engineering` · `Ollama` · `pytest`
 
-`FastAPI` · `RAG` · `embeddings` · `pgvector` · `LangChain` · `MCP` · `Agentes` · `Avaliação de LLMs` · `Docker` · `GitHub Actions` · `pandas`
+**Estudando até jan/2027**
+
+`Agentes` · `LangChain` · `LangGraph` · `MCP` · `AWS` · `pandas`
 
 **Fundamentos da pós-graduação**
 
@@ -64,7 +66,7 @@ Três produtos de IA para a **VaultPay**, uma fintech fictícia, em repositório
 
 <p align="center">
   Guareí, SP · Brasil &nbsp;·&nbsp; aberta a vagas remotas ou híbridas<br>
-  <sub>Português (nativo) · Inglês (técnico) · Espanhol (técnico)</sub>
+  <sub>Português (nativo) · Inglês (técnico)</sub>
 </p>
 
 <p align="center">
