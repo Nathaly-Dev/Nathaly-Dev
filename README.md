@@ -28,7 +28,7 @@ Três produtos de IA para a **VaultPay**, uma fintech fictícia, em repositório
 
 | Projeto | O que é | Status |
 | :------ | :------ | :----- |
-| **[Assist](https://github.com/Nathaly-Dev/vaultpay-assist)**<br><sub>Python · FastAPI · PostgreSQL + pgvector · Ollama · React</sub> | Atendimento ao cliente com IA (RAG): responde só com respostas aprovadas, cita a fonte, encaminha para um atendente humano quando não sabe e mascara dados pessoais (LGPD). Avaliado com 100 perguntas: **81 certas entregues**; trocar "o modelo escreve" por "o modelo escolhe" baixou as erradas de 18 para 11 e o tempo mediano de 11,7 s para 5,4 s. | Quase finalizado |
+| **[Assist](https://github.com/Nathaly-Dev/vaultpay-assist)**<br><sub>Python · FastAPI · PostgreSQL + pgvector · Ollama · React</sub> | Atendimento ao cliente com IA (RAG): responde só com respostas aprovadas, cita a fonte, encaminha para um atendente humano quando não sabe e mascara dados pessoais (LGPD). Avaliado com 100 perguntas: **81 certas entregues**; trocar "o modelo escreve" por "o modelo escolhe" baixou as erradas de 18 para 11 e o tempo mediano de 11,7 s para 5,4 s. | Em desenvolvimento |
 | **Insights**<br><sub>repositório em breve</sub> | Agente de IA que responde perguntas em linguagem natural sobre dados financeiros internos, consultando o banco com segurança: somente leitura, bloqueio de SQL perigoso e log de auditoria. Mostra cards de métrica, gráficos, tabela e o SQL gerado. | Em desenvolvimento |
 | **Triage**<br><sub>repositório em breve</sub> | Triagem interna de tickets e contestações: classifica categoria e prioridade e compara ML clássico com LLM (custo x acurácia). Um humano aprova ou recusa a sugestão da IA. Painel de back-office. | Em desenvolvimento |
 
